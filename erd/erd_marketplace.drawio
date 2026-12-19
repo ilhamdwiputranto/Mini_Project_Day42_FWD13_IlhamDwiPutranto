@@ -1,0 +1,435 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="m6HDFy3T5QA9I01ptlWq">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tbl_users" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;roundedPerimeter=1;" value="users" vertex="1">
+          <mxGeometry height="300" width="674" x="911" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r1" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r1_k" parent="u_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r1_v" parent="u_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="id : INT AUTO_INCREMENT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r2" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r2_k" parent="u_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r2_v" parent="u_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="name : VARCHAR(100) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r3" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r3_k" parent="u_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=2;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="UQ" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r3_v" parent="u_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="email : VARCHAR(100) NOT NULL UNIQUE" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r4" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r4_k" parent="u_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r4_v" parent="u_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="password_hash : VARCHAR(255) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r5" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r5_k" parent="u_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r5_v" parent="u_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="role : ENUM(&#39;buyer&#39;,&#39;seller&#39;,&#39;admin&#39;) NOT NULL DEFAULT &#39;buyer&#39;" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r6" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r6_k" parent="u_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r6_v" parent="u_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="phone : VARCHAR(20) NULL" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r7" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r7_k" parent="u_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r7_v" parent="u_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="address : TEXT NULL" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r8" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r8_k" parent="u_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r8_v" parent="u_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="created_at : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r9" parent="tbl_users" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="674" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="u_r9_k" parent="u_r9" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_r9_v" parent="u_r9" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="updated_at : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP" vertex="1">
+          <mxGeometry height="30" width="634" x="40" as="geometry">
+            <mxRectangle height="30" width="634" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tbl_categories" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;roundedPerimeter=1;" value="product_categories" vertex="1">
+          <mxGeometry height="120" width="380" x="332" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="c_r1" parent="tbl_categories" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="380" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c_r1_k" parent="c_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_r1_v" parent="c_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="id : INT AUTO_INCREMENT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="340" x="40" as="geometry">
+            <mxRectangle height="30" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_r2" parent="tbl_categories" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="380" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c_r2_k" parent="c_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=2;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="UQ" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_r2_v" parent="c_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="name : VARCHAR(100) NOT NULL UNIQUE" vertex="1">
+          <mxGeometry height="30" width="340" x="40" as="geometry">
+            <mxRectangle height="30" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_r3" parent="tbl_categories" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c_r3_k" parent="c_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_r3_v" parent="c_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="description : TEXT NULL" vertex="1">
+          <mxGeometry height="30" width="340" x="40" as="geometry">
+            <mxRectangle height="30" width="340" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tbl_products" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#fff2cc;strokeColor=#d6b656;rounded=1;roundedPerimeter=1;" value="products" vertex="1">
+          <mxGeometry height="330" width="670" x="10" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r1" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r1_k" parent="p_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r1_v" parent="p_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="id : INT AUTO_INCREMENT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r2" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r2_k" parent="p_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="FK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r2_v" parent="p_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="category_id : INT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r3" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r3_k" parent="p_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="FK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r3_v" parent="p_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="seller_id : INT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r4" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r4_k" parent="p_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r4_v" parent="p_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="name : VARCHAR(150) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r5" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r5_k" parent="p_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r5_v" parent="p_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="description : TEXT NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r6" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r6_k" parent="p_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r6_v" parent="p_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="price : DECIMAL(12,2) NOT NULL CHECK (price &gt;= 0)" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r7" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r7_k" parent="p_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r7_v" parent="p_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="stock : INT NOT NULL DEFAULT 0 CHECK (stock &gt;= 0)" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r8" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r8_k" parent="p_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r8_v" parent="p_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="image_url : VARCHAR(255) NULL" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r9" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r9_k" parent="p_r9" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r9_v" parent="p_r9" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="created_at : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r10" parent="tbl_products" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="670" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="p_r10_k" parent="p_r10" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_r10_v" parent="p_r10" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="updated_at : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP" vertex="1">
+          <mxGeometry height="30" width="630" x="40" as="geometry">
+            <mxRectangle height="30" width="630" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tbl_transactions" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#f8cecc;strokeColor=#b85450;rounded=1;roundedPerimeter=1;" value="transactions" vertex="1">
+          <mxGeometry height="270" width="569" x="971" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r1" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r1_k" parent="t_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r1_v" parent="t_r1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="id : INT AUTO_INCREMENT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r2" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r2_k" parent="t_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="FK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r2_v" parent="t_r2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="buyer_id : INT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r3" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r3_k" parent="t_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;fontStyle=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="FK" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r3_v" parent="t_r3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="product_id : INT NOT NULL" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r4" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r4_k" parent="t_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r4_v" parent="t_r4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="quantity : INT NOT NULL CHECK (quantity &gt; 0)" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r5" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r5_k" parent="t_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r5_v" parent="t_r5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="unit_price : DECIMAL(12,2) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r6" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r6_k" parent="t_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r6_v" parent="t_r6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="total_price : DECIMAL(12,2) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r7" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r7_k" parent="t_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r7_v" parent="t_r7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="status : ENUM(&#39;pending&#39;,&#39;paid&#39;,&#39;shipped&#39;,&#39;completed&#39;,&#39;cancelled&#39;) NOT NULL DEFAULT &#39;pending&#39;" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r8" parent="tbl_transactions" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="569" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="t_r8_k" parent="t_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=1;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry">
+            <mxRectangle height="30" width="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_r8_v" parent="t_r8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="transaction_date : TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP" vertex="1">
+          <mxGeometry height="30" width="529" x="40" as="geometry">
+            <mxRectangle height="30" width="529" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_cat_prod" edge="1" parent="1" source="c_r1" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=1;" target="p_r2" value="categorizes (1 : N)">
+          <mxGeometry relative="1" x="-0.1301" y="-2" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="616" y="-243" />
+              <mxPoint x="616" y="-23" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_prod" edge="1" parent="1" source="u_r1" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=1;" target="p_r3" value="uploads (1 : N)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_trans" edge="1" parent="1" source="u_r1" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=1;" target="t_r2" value="buys (1 : N)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-308" y="-242" />
+              <mxPoint x="-308" y="148" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_prod_trans" edge="1" parent="1" source="p_r1" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=1;" target="t_r3" value="sold in (1 : N)&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
